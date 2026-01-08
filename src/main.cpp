@@ -19,7 +19,6 @@ const int pwmResolution = 8;
 const int pwmLedChannelTFT = 0;
 
 // put function declarations here:
-int myFunction(int, int);
 void displayStatus(const char* message);
 
 void setup() {
@@ -60,9 +59,6 @@ void setup() {
         default: displayStatus("Unknown error"); break;
     }
   }
-
-  int result = myFunction(2, 3);
-  Serial.printf("The result is: %d\n", result);
 }
 
 void loop() {
@@ -88,11 +84,6 @@ void loop() {
   // Serial.print("Timestamp: "); Serial.println(d.timestamp);
 
   delay(15000);
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
 }
 
 void displayStatus(const char* message) {
